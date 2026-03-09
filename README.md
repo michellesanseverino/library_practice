@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=4F8EF7&center=true&vCenter=true&width=600&lines=📚+Digital+Library+System;Sistema+de+Biblioteca+Digital" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=4F8EF7&center=true&vCenter=true&width=600&lines=Digital+Library+System;Sistema+de+Biblioteca+Digital" alt="Typing SVG" />
 
 <br/>
 
